@@ -1,0 +1,64 @@
+﻿# Visual Studio 2022 .gitignore
+
+## Ignore Visual Studio-generated files and folders
+.vs/
+*.suo
+*.user
+*.userprefs
+*.log
+*.obj
+*.pdb
+*.ilk
+*.aps
+*.bsc
+*.sbr
+*.res
+*.pch
+*.ipch
+*.ncb
+*.opendb
+*.tlog
+*.idb
+*.lib
+*.exp
+*.map
+*.manifest
+*.vshost.*
+*.testsettings
+*.trx
+*.vspscc
+*.vssscc
+*.vsw
+*.bak
+*.code-workspace
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+## Ignore compiled output
+[Bb]in/
+[Oo]bj/
+
+## Ignore NuGet packages
+packages/
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+## Ignore ReSharper and other extensions
+*.DotSettings
+*.ReSharper
+*.ReSharper.user
+_ReSharper.*/
+
+## Ignore temporary files
+Temp/
+tmp/
+
+## Ignore other common files
+Thumbs.db
+Desktop.ini
+
+## Project-specific ignored files (add as needed)
+# For example, to ignore a specific project's bin/ folder:
+# MyProject/bin/

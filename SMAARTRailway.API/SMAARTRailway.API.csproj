@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="9.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="9.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GPSdataReader\SMAARTRailway.BAL.csproj" />
+    <ProjectReference Include="..\RailwayDataAccess\SMAARTRailway.DAL.csproj" />
+    <ProjectReference Include="..\SMAARTRailway.BAL\SMAARTRailway.BAL.csproj" />
+    <ProjectReference Include="..\SMAARTRailway.DAL\SMAARTRailway.DAL.csproj" />
+    <ProjectReference Include="..\SMAARTRailway.Model\SMAARTRailway.Model.csproj" />
+  </ItemGroup>
+
+</Project>
